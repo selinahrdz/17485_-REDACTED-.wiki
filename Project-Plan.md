@@ -4,5 +4,9 @@ used and so on
 
 Team Members: Rodney Deransburg, Frankie Ortiz, Zhien Lu, Alexis Torres, Selina Hernandez   
 
+Sprint Velocity:
+
 
 Collaboration Tools: Discord, Text/groupchat
+
+Development Tools: Python, MongoDB, React-Javascript
