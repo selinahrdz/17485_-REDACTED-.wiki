@@ -9,4 +9,4 @@ Sprint Velocity: two weeks
 
 Collaboration Tools: Discord, Text/groupchat
 
-Development Tools: Python, MongoDB, React-Javascript
+Development Tools: Python, MongoDB, React-Javascript, Heroku Cloud Deploy
