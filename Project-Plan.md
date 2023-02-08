@@ -4,7 +4,7 @@ used and so on
 
 Team Members: Rodney Deransburg, Frankie Ortiz, Zhien Lu, Alexis Torres, Selina Hernandez   
 
-Sprint Velocity:
+Sprint Velocity: two weeks
 
 
 Collaboration Tools: Discord, Text/groupchat
